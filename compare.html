@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <title>Trajectory Comparison</title>
+  <meta name="description" content="Interactive VGGT-Omega and LingBot-MAP map comparisons.">
+  <script>
+    (function () {
+      var key = "vggt-showcase-theme";
+      var root = document.documentElement;
+      try {
+        var saved = window.localStorage.getItem(key);
+        root.dataset.theme = saved === "light" || saved === "dark" ? saved : "light";
+      } catch (err) {
+        root.dataset.theme = "light";
+      }
+    }());
+  </script>
+  <link rel="stylesheet" href="style.css?v=hip3r-anonymous-compare-20261112">
+</head>
+<body>
+  <a class="skip-link" href="#app">Skip to content</a>
+  <header class="topbar">
+    <a class="site-brand" href="./" aria-label="HiP3R home"><span class="brand-lockup" aria-hidden="true"><span class="brand-letter">H</span><svg class="brand-bolt" viewBox="0 0 44 80" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false"><path class="bolt-face" d="M27 0H44L28 30H42L5 80L15 45H0L27 0Z"/><path class="bolt-edge" d="M28 30H42L5 80L30 38H19L36 0H44L28 30Z"/></svg><span class="brand-letter brand-ending">P3R</span></span></a>
+    <div class="topbar-actions">
+      <nav aria-label="Showcase navigation">
+        <a href="./#compare">Trajectory Comparison</a>
+        <a href="./#videos">Reconstruction videos</a>
+        <a href="./#glbs">Interactive reconstructions</a>
+        <a href="./#method">Method</a>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch color theme" title="Switch color theme">
+        <svg class="theme-icon theme-icon-sun" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+        <svg class="theme-icon theme-icon-moon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M20.5 14a9 9 0 0 1-11-11A9 9 0 1 0 20.5 14Z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1">
+    <div class="loading-card">Loading map comparison...</div>
+  </main>
+
+  <footer class="site-footer"><a href="./" class="footer-brand" aria-label="HiP3R home"><span class="brand-lockup" aria-hidden="true"><span class="brand-letter">H</span><svg class="brand-bolt" viewBox="0 0 44 80" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false"><path class="bolt-face" d="M27 0H44L28 30H42L5 80L15 45H0L27 0Z"/><path class="bolt-edge" d="M28 30H42L5 80L30 38H19L36 0H44L28 30Z"/></svg><span class="brand-letter brand-ending">P3R</span></span></a><a href="#app">Back to top ↑</a></footer>
+
+  <script src="vendor/three-r128/three.min.js"></script>
+  <script src="vendor/three-r128/TrackballControls.js"></script>
+  <script src="vendor/three-r128/GLTFLoader.js"></script>
+  <script src="viewer.js?v=long-opposite-view-20261112"></script>
+  <script src="assets/showcase/manifest.js?v=display-only-20261117"></script>
+  <script src="page.js?v=comparisons-2"></script>
+</body>
+</html>
